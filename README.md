@@ -181,7 +181,7 @@
 ### GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=tejassxo&show_icons=true&bg_color=000000&title_color=f5f5f7&text_color=86868b&icon_color=d1d1d6&border_color=2c2c2e&count_private=true&include_all_commits=true" height="165" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=tejassxo&show_icons=true&bg_color=000000&title_color=f5f5f7&text_color=86868b&icon_color=d1d1d6&border_color=2c2c2e" height="165" alt="GitHub Stats" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tejassxo&layout=compact&bg_color=000000&title_color=f5f5f7&text_color=86868b&border_color=2c2c2e" height="165" alt="Top Languages" />
 </div>
 
